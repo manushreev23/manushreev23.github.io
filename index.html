@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manushree V </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#home" class="logo">Manushree V</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+               <!-- <li><a href="#skills">Skills</a></li> -->
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <!-- <p class="hero-subtitle">AI/ML Developer</p> -->
+            <h1>Hi, I'm <span class="gradient-text">Manushree V</span></h1>
+            <p class="hero-description">
+                Final-year CSE student passionate about AI, Data Science, Software Development and building innovative solutions that solve real-world problems.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn-primary">View Projects <i class="fas fa-arrow-right"></i></a>
+                <a href="#contact" class="btn-secondary">Contact Me</a>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p style="text-align: justify;">I’m a final-year Computer Science and Engineering student with a strong foundation in mathematics and computer science. I’m really interested in Artificial Intelligence and software development, and I enjoy exploring how technology can be used to solve real-world problems.
+
+                      </p>
+                    <p style="text-align: justify;">
+                       Right now, I’m looking for an opportunity where I can learn, grow, and contribute while gaining hands-on experience in a real work environment.
+ </p>
+                    
+                </div>
+
+
+                
+                 <div class="contact-info">
+                    <div class="achievement-badge">
+                        <i class="fas fa-trophy"></i>
+                        <span>3rd Prize - Arohan 2.0 Project Exhibition</span>
+                    </div>
+                    <div class="achievement-badge">
+                        <i class="fas fa-trophy"></i>
+                        <span>Academic Excellence Award</span>
+                    </div>
+
+                    <div class="social-links" style="margin-top: 50px;align-items: center;">
+                <a href="https://www.linkedin.com/in/manushreev/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/manushreev23" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="mailto:vmanushree23@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+                   
+                </div>
+
+
+
+
+                <!--
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">3+</span>
+                        <span class="stat-label">Internships</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">95%</span>
+                        <span class="stat-label">ML Accuracy</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">4+</span>
+                        <span class="stat-label">Certifications</span>
+                    </div>
+                </div>-->
+            </div>
+        </div>
+    </section>
+
+   
+    
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&auto=format&fit=crop" alt="Smart Document Analyzer">
+                        <div class="project-overlay">
+                            <a href="https://github.com/manushreev23/RAG-based-project.git" class="project-link"><i class="fab fa-github"></i> View Code</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Smart Document Analyzer (RAG)</h3>
+                        <p>AI-powered document analysis using RAG technology</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Streamlit</span>
+                            <span>Langchain</span>
+                        </div>
+                        <button class="btn-details" onclick="openModal(1)">View Details</button>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&auto=format&fit=crop" alt="Biometric Transaction System">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Ayesha-Muskan-2114/Secure-Transaction-System.git" class="project-link"><i class="fab fa-github"></i> View Code</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Biometric-Enabled Secure Transaction System</h3>
+                        <p>Secure transactions using facial recognition</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>FastAPI</span>
+                            <span>Next.js</span>
+                        </div>
+                       <button class="btn-details" onclick="openModal(2)">View Details</button>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&auto=format&fit=crop" alt="Healthcare Premium Prediction">
+                        <div class="project-overlay">
+                            <a href="https://github.com/manushreev23/ML-project-health-premium-prediction-project.git" class="project-link"><i class="fab fa-github"></i> View Code</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Healthcare Premium Prediction</h3>
+                        <p>ML model for insurance premium estimation</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Scikit-learn</span>
+                            <span>Pandas</span>
+                        </div>
+                       <button class="btn-details" onclick="openModal(3)">View Details</button>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&auto=format&fit=crop" alt="AI Medical Report Analyzer">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fab fa-github"></i> View Code</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>AI Medical Report Analyzer</h3>
+                        <p>AI tool for analyzing medical reports</p>
+                        <div class="project-tech">
+                            <span>Streamlit</span>
+                            <span>Python</span>
+                            <span>EasyOCR</span>
+                        </div>
+                       <button class="btn-details" onclick="openModal(4)">View Details</button>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&auto=format&fit=crop" alt="Movie Recommender System">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fab fa-github"></i> View Code</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Movie Recommender System</h3>
+                        <p>Content-based movie recommendation engine</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Streamlit</span>
+                            <span>NumPy</span>
+                        </div>
+                        <button class="btn-details" onclick="openModal(5)">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="experience-grid">
+                <!-- Experience 1 -->
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div class="experience-title">
+                            <h3>AI with Cloud Computing Intern</h3>
+                            <p class="company">Suprmentr</p>
+                        </div>
+                    </div>
+                    <div class="experience-meta">
+                        <span><i class="fas fa-calendar"></i> Feb 2026 - May 2026</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Remote</span>
+                    </div>
+                    <ul class="experience-contributions">
+                       <li>Built end-to-end ML models with data preprocessing, training, and evaluation</li>
+                        <li>Utilized tools like NumPy, Pandas, and Scikit-learn, to implement data-driven solutions and optimize model performance</li>
+                        <li>Explored RAG, prompt engineering, and cloud deployment concepts to design scalable AI solutions</li>
+                    </ul>
+                </div>
+                <!-- Experience 2 -->
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="experience-title">
+                            <h3>Machine Learning Coursework</h3>
+                            <p class="company">Codebasics</p>
+                        </div>
+                    </div>
+                    <div class="experience-meta">
+                        <span><i class="fas fa-calendar"></i> 2025</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Remote</span>
+                    </div>
+                    <ul class="experience-contributions">
+                        <li>Completed comprehensive ML training</li>
+                        <li>Built real-world ML projects</li>
+                        <li>Learned best practices in data science</li>
+                    </ul>
+                </div>
+                <!-- Experience 3 -->
+                
+
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="experience-title">
+                            <h3>Web Development Intern</h3>
+                            <p class="company">Skill Craft Technology</p>
+                        </div>
+                    </div>
+                    <div class="experience-meta">
+                        <span><i class="fas fa-calendar"></i> Nov 2024</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Remote</span>
+                    </div>
+                    <ul class="experience-contributions">
+                        <li>Developed responsive web applications</li>
+                        <li>Worked with modern JavaScript frameworks</li>
+                        <li>Learned industry best practices</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Certifications -->
+            <div class="certifications">
+                <h3><i class="fas fa-certificate"></i> Certifications</h3>
+                <div class="certifications-list">
+                    <div class="certification-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Machine Learning – Codebasics</span>
+                    </div>
+                    <div class="certification-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Python – Infosys Springboard</span>
+                   <!-- </div>
+                    <div class="certification-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Web Development – Skill Craft Technology</span>
+                    </div>
+                    <div class="certification-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>AI with Cloud Computing – Suprmentr</span>
+                    </div>-->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>Feel free to reach out for collaborations, projects, or just to say hello!</p>
+                    <div class="contact-links">
+                        <a href="mailto:vmanushree23@gmail.com" class="contact-link">
+                            <i class="fas fa-envelope"></i>
+                            <span>vmanushree23@gmail.com</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/manushreev/" target="_blank" class="contact-link">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://github.com/manushreev23" target="_blank" class="contact-link">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                    </div>
+                </div>
+              <!--  <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Manushree V. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/manushreev/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/manushreev23" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="mailto:vmanushree23@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
