@@ -1,15 +1,16 @@
 // Project Data
 const projectsData = {
     1: {
-    title: "Smart Document Analyzer (RAG)",
-    description: "Developed an intelligent document analysis system using Retrieval-Augmented Generation (RAG) to process and understand complex text-based documents. The system extracts key information, generates summaries, and answers user queries based on contextual understanding.",
-    technologies: ["Python", "Streamlit", "LangChain", "FAISS"],
+    title: "AI POWERED MULTI-MODAL RAG SYSTEM",
+    description: "Developed an AI-powered Multi-Modal RAG platform for semantic question answering from PDFs, documents, audio files, and YouTube videos using LangChain, FAISS, embeddings, and LLMs, with features like AI chat, transcript understanding, and PDF-to-PPT generation.",
+    technologies: ["Python", "Streamlit", "LangChain", "Pinecone"],
     features: [
         "RAG-based document understanding",
+        "Features like AI chat, transcript understanding, and PDF-to-PPT generation.",
         "Real-time question answering and summarization",
         "Efficient document indexing and semantic retrieval",
         "Interactive user interface using Streamlit",
-        "Supports PDF and text document inputs"
+        "Supports  PDFs, documents, audio files, and YouTube videos link inputs"
     ]
     
 },
